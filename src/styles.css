@@ -1,0 +1,158 @@
+:root {
+  /* Soft, low-contrast palette for a calm visual field. */
+  --bg: #f4f7f5;
+  --card: #ffffff;
+  --accent: #7bbf9c;
+  --accent-soft: #cfe8db;
+  --text: #2b2f2d;
+  --muted: #6b766f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", "Verdana", "Geneva", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.screen {
+  width: 100%;
+  max-width: 720px;
+  display: grid;
+  gap: 20px;
+  text-align: center;
+}
+
+.title {
+  font-size: 2.2rem;
+  margin: 0;
+}
+
+.subtitle {
+  margin: 0;
+  color: var(--muted);
+}
+
+.card {
+  background: var(--card);
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.card-title {
+  margin: 0 0 12px;
+}
+
+.card-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  border: 2px solid var(--accent);
+}
+
+.apple {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: #f2b89b;
+  border: 2px solid #e28f6e;
+}
+
+.plus {
+  font-size: 1.6rem;
+  color: var(--muted);
+}
+
+.answer-row {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.answer-button {
+  font-size: 1.4rem;
+  padding: 16px 28px;
+  border-radius: 14px;
+  border: 2px solid var(--accent);
+  background: white;
+  cursor: pointer;
+}
+
+.answer-button:hover {
+  background: var(--accent-soft);
+}
+
+.big-button {
+  font-size: 1.4rem;
+  padding: 18px 24px;
+  border-radius: 16px;
+  border: none;
+  background: var(--accent);
+  color: white;
+  cursor: pointer;
+}
+
+.card-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.feedback {
+  min-height: 28px;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.parent-panel {
+  background: var(--card);
+  padding: 16px;
+  border-radius: 12px;
+  display: grid;
+  gap: 10px;
+}
+
+.panel-title {
+  margin: 0 0 8px;
+  color: var(--muted);
+}
+
+.toggle {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.progress {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
